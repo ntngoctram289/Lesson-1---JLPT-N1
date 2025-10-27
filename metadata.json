@@ -1,0 +1,5 @@
+{
+  "name": "Japanese N1 Flashcards & Quiz",
+  "description": "An interactive web application to study Japanese N1 vocabulary and grammar using flashcards, a mini-quiz, and a Gemini-powered AI tutor. Features include text-to-speech for pronunciation practice.",
+  "requestFramePermissions": []
+}
